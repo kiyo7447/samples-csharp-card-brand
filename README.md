@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> このリポジトリは [samples-csharp](https://github.com/kiyo7447/samples-csharp/tree/main/card-brand) に統合しました。今後の更新は統合先で行います。
+
 Utility-CSharp-GetBrand
 =======================
 
